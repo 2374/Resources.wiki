@@ -26,6 +26,7 @@ The following tutorials are written in order.
 - Unplug the power cable to the radio
 - Press the “Load Firmware” button, then when prompted, plug in the power cable back into the radio
 - Wait until the small window prompts saying that it has successfully finished the flash
+- Press the "Configure" button
 - Unplug the power cable to the radio then disconnect the ethernet cable
 - Repeat for multiple radios
 
