@@ -2,7 +2,7 @@
 
 This page was originally created in the off-season in our 2017 to 2018 season by your local software savior, Nicolas Espinoza. Ironically enough, I will probably be the only one actually reading this article in the future. While some parts of these page may seem very obvious or simple, this page is created to be easy to understand and simple. This page would also be extremely useful in the case of my absence.
 
-These tutorials are written from my memory and therefore not 100% reliable. Please refer to the sources at the bottom of this page for the original unedited steps. If there is an issue that you encounter that I do not address, please edit this page to help future people with your solution.
+These tutorials are written from my memory and therefore not 100% reliable. Please refer to the sources at the bottom of this page for the original unedited steps if necessary. If there is an issue that you encounter that I do not address, please edit this page to help future users with your solution.
 
 The following tutorials are written in order.
 
