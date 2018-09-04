@@ -5,7 +5,7 @@
 ***
 **Robotics**  
 [Bunny Bots](https://github.com/2374/Resources/wiki/Bunny-Bots)  
-[Season](https://github.com/2374/Resources/wiki/Season)
+[Season](https://github.com/2374/Resources/wiki/Season)  
 [Girl’s Generation](https://github.com/2374/Resources/wiki/Girl%E2%80%99s-Generation)  
 ***
 **Resources**  
