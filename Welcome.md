@@ -16,6 +16,6 @@ As the years pass, it’s important to continue updating this Wiki so it can mai
    * [Documentation](https://github.com/2374/Resources/wiki/Documentation)  
    * [Troubleshooting](https://github.com/2374/Resources/wiki/Troubleshooting)   
 * Media
-   * [Website](team2374.com)
-   * [Instagram](instagram.com/jesuit_crusaderbots)
-   * [Discord](bit.ly/2374discord)
+   * [Website](http://team2374.com)
+   * [Instagram](https://instagram.com/jesuit_crusaderbots)
+   * [Discord](https://bit.ly/2374discord)
